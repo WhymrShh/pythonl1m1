@@ -1,0 +1,20 @@
+meme_dict = {
+            "CRINGE": "Garip ya da utandırıcı bir şey",
+            "LOL": "Komik bir şeye verilen cevap",
+            "ROFL" : "bir şakaya karşılık cevap",
+            "SHEESH" : "onaylamamak",
+            "CREEPY" : "korkunç",
+            "AGGRO" : "agresifleşmek/sinirlenmek",
+            "cringe" : "Garip ya da utandırıcı bir şey",
+            "lol" : "Komik bir şeye verilen cevap",
+            "rofl" : "bir şakaya karşılık cevap",
+            "sheesh" : "onaylamamak",
+            "creepy" : "korkunç",
+            "aggro" : "agresifleşmek/sinirlenmek"
+            }
+word = input("Anlamadığınız bir kelime yazın (hepsini büyük harflerle yazın!): ")
+if word in meme_dict.keys():
+    print(meme_dict[word])
+else:
+    # Kelime eşleşmiyorsa ne yapmalıyız?
+    print("Bu söz sözlüğümde yok!")
